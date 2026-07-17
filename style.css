@@ -1,0 +1,78 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#090909,#151a30,#08080d);
+    overflow:hidden;
+    padding:24px;
+}
+
+.container{
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+.flip-btn{
+    margin-top:28px;
+    padding:14px 28px;
+    border:none;
+    border-radius:999px;
+    background:linear-gradient(135deg,#00d4ff,#7b2cff);
+    color:white;
+    font-size:16px;
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    cursor:pointer;
+    box-shadow:0 0 20px rgba(0, 212, 255, 0.35), inset 0 0 12px rgba(255,255,255,0.2);
+    transition:transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.flip-btn:hover{
+    transform:translateY(-3px) scale(1.02);
+    box-shadow:0 0 30px rgba(0, 212, 255, 0.5), inset 0 0 16px rgba(255,255,255,0.25);
+}
+
+.flip-btn:active{
+    transform:scale(0.97);
+}
+
+h1{
+    color:white;
+    margin-bottom:45px;
+    font-size:42px;
+    letter-spacing:2px;
+    text-shadow:0 0 15px cyan;
+}
+
+.cards{
+    display:flex;
+    gap:35px;
+}
+
+.card{
+    width:170px;
+    height:240px;
+    perspective:1000px;
+    cursor:pointer;
+}
+img{
+  width: 100%;
+  height: 100%;
+  border-radius: 5px;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    transition:.3s;
+}

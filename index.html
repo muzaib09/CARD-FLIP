@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card Flip Game</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Card Flip Game</h1>
+
+      <div class="cards">
+        <div class="card">
+          <img
+            src="images/cardback.png"
+            alt="cards"
+            class="animate__animated"
+            id="card1"
+            onclick="card1()"
+          />
+        </div>
+
+        <div class="card">
+          <img
+            src="images/cardback.png"
+            alt="cards"
+            class="animate__animated"
+            id="card2"
+            onclick="card2()"
+          />
+        </div>
+
+        <div class="card">
+          <img
+            src="images/cardback.png"
+            alt="cards"
+            class="animate__animated"
+            id="card3"
+            onclick="card3()"
+          />
+        </div>
+      </div>
+    </div>
+    <button class="flip-btn" type="button" onclick="flipCards()">
+      Flip Cards
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
